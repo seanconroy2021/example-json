@@ -1,0 +1,8 @@
+{
+  "systems": [
+    {
+      "systemName": "releaseNotes",
+      "dynamic": true
+    }
+  ]
+}
