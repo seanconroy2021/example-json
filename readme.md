@@ -1,8 +1,8 @@
+# JSON Validation
 
+This script validates JSON files against a schema.
 
-# example json 
-
-To run: 
+## Usage
 ```
-check-jsonschema --schemafile schema/dataKeys.json  <file>
+./validate-json.sh <folder_name> <schema_file>
 ```
